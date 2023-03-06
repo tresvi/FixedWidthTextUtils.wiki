@@ -39,8 +39,8 @@ Also, the Parse<T> function will control the range in all numeric types.
 #### Conversion to Text Line from model Class
 With a properly decorated model class, you can not only parse text, also it is possible to convert the class in the text line equivalent using ToTextLine() function.
 
-####Compatibility
-Being developed under the .NET standard, the mass is compatible with the following runtimes:
+#### Extensibility
+Although the library contains the necessary definitions to cover all C# data types, there is the possibility of creating new types by extending the String Field abstract class.
 
 
 ### Use description and Functioning
@@ -49,7 +49,7 @@ The use of the library is based on the definition of a model class that represen
 Done this, the library allows load an instance of this class with the data in a text line by means of Parse() function, or do the inverse way, converting the class in a line text equivalent by means of ToTextLine() function. 
 
 
-## Compatibility
+### Compatibility
 Being developed under the [.NET Standard 2.0](https://docs.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0), the same is compatible with the following runtimes:
 
 | Implementation | Segundo encabezado |
@@ -57,8 +57,6 @@ Being developed under the [.NET Standard 2.0](https://docs.microsoft.com/en-us/d
 | .NET Framework  | 4.6.1, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8  |
 | .NET y .NET Core  | 2.0, 2.1, 2.2, 3.0, 3.1, 5.0, 6.0 y posteriores  |
 
-### Extensibility
-Although the library contains the necessary definitions to cover all C# data types, there is the possibility of creating new types by extending the String Field abstract class.
 
 ### Next improvements
 Under construction...
