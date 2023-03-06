@@ -14,11 +14,11 @@ All of this without write business parse logic or validation code, simply descri
 
 ### Table of Content
 
-* [Why use FixedWidthTextUtils?]
-* [Use Description and functionality]
-* [Compatibility]
-* [Next improvements]
-* [Basic Sample]
+* [Why use FixedWidthTextUtils?](https://github.com/tresvi/FixedWidthTextUtils/wiki#why-use-fixedwidthtextutils)
+* [Use Description and functionality](https://github.com/tresvi/FixedWidthTextUtils/wiki#use-description-and-functioning)
+* [Compatibility](https://github.com/tresvi/FixedWidthTextUtils/wiki#compatibility)
+* [Next improvements](https://github.com/tresvi/FixedWidthTextUtils/wiki#next-improvements)
+* [Examples](https://github.com/tresvi/FixedWidthTextUtils/wiki/Examples)
 
 ***
 
