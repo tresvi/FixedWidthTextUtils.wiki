@@ -57,7 +57,7 @@ Being developed under the [.NET Standard 2.0](https://docs.microsoft.com/en-us/d
 | Implementation | Runtime version |
 | ------------- | ------------- |
 | .NET Framework  | 4.6.1, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8  |
-| .NET y .NET Core  | 2.0, 2.1, 2.2, 3.0, 3.1, 5.0, 6.0 y later|
+| .NET y .NET Core  | 2.0, 2.1, 2.2, 3.0, 3.1, 5.0, 6.0 and later|
 
 ***
 
