@@ -27,7 +27,7 @@ All of this without write business parse logic or validation code, simply descri
 #### Code Simplification and decrease of probability of errors
 Quit the parse logic of the business code, avoiding dirtying the code with very complex functions and rules destined to parse and validate the string text, providing greater clarity to the program approached only to the business logic.
 The parse rules are applied directly in the class that models the data to parse by means of _Attributes_ describing its field size, format and type.
-Because the model class known all characteristics early mentioned, the library will generate and apply  automatically a set of validations to the analized text.
+Because the model class knows all characteristics early mentioned, the library will generate and apply  automatically a set of validations to the analyzed text.
 
 #### Detailed description in face of a failure
 When the model class has been decorated with the attributes from this library, already knowns all about the parse rules. This knowledge allow it analyze the possible errors in the text line to parse and even inconsistencies in the definition provided by the developer. (For example, try to parse a string field to fill a numeric property). All this makes possible the generation of exceptions with very specific messages indicating the cause, the error position and its related property.
